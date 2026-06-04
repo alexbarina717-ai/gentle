@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Landing Page</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee {
+  animation: marquee 28s linear infinite;
+}
+
+.marquee:hover {
+  animation-play-state: paused;
+}
+
+.marquee img:hover,
+.marquee span:hover {
+  transform: scale(1.08);
+}
+
+.marquee img,
+.marquee span {
+  transition: all .3s ease;
+}
+</style>
+</head>
+
+<body class="bg-[#f5f1ff] px-6 lg:px-16 overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <div class="flex justify-center pt-6">
+
+    <div class="flex items-center gap-4">
+
+      <nav class="bg-white px-6 py-3 rounded-full shadow-md flex items-center gap-10">
+
+        <!-- LOGO -->
+        <h1 class="font-black text-sm">
+          GENTLE FORM
+        </h1>
+
+        <!-- LINKS -->
+        <ul class="hidden md:flex items-center gap-8 text-sm text-gray-600">
+
+          <li><a href="#" class="hover:text-black transition">Home</a></li>
+          <li><a href="#" class="hover:text-black transition">About</a></li>
+          <li><a href="#" class="hover:text-black transition">Templates</a></li>
+          <li><a href="#" class="hover:text-black transition">Pricing</a></li>
+
+        </ul>
+
+      </nav>
+
+      <!-- LOGIN -->
+      <button class="bg-black text-white px-5 py-3 rounded-full text-sm shadow-md hover:scale-105 transition">
+        Login
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- HERO TEXT ONLY -->
+  <div class="text-center mt-24">
+
+    <p class="uppercase text-sm tracking-[4px] text-gray-500 mb-5">
+      Premium Templates
+    </p>
+
+    <h1 class="text-5xl lg:text-7xl font-black leading-[1.1] text-gray-900">
+      Build stunning presentations faster.
+    </h1>
+
+    <p class="text-gray-500 text-lg mt-6 leading-8 max-w-xl mx-auto">
+      Create modern slides and clean presentations for your startup and business with a premium feel.
+    </p>
+
+    <button class="bg-[#7c49d4] hover:bg-[#370f77] transition text-white px-8 py-4 rounded-full mt-8 shadow-lg">
+      Explore Now
+    </button>
+
+  </div>
+
+  <!-- SMOOTH CONNECTION -->
+   <div class="h-20 bg-gradient-to from-[#f5f1ff] to-white"></div> 
+
+  <!-- IMAGE SECTION (MOVED HERE) -->
+  <div class="flex justify-center relative py-10">
+
+    <div class="absolute w-96 h-96 bg-purple-300 blur-3xl opacity-30 rounded-full"></div>
+
+    <img
+      src="https://i.pinimg.com/1200x/23/f6/f3/23f6f38346bd7ab660d5939154b2eac7.jpg"
+      class="relative rounded-3xl shadow-4xl border-5 border-black-100 w-[95%] lg:w-[80%]"
+    />
+
+  </div>
+
+  <!-- TRUSTED BY -->
+<!-- TRUSTED BY -->
+<!-- TRUSTED BY -->
+<section class="py-20 relative">
+
+  <p class="text-center text-gray-400 text-sm uppercase tracking-[4px] mb-12">
+    Trusted by teams worldwide
+  </p>
+
+  <div class="overflow-hidden">
+
+    <div class="flex gap-20 items-center whitespace-nowrap marquee w-max">
+
+      <!-- Company -->
+      <div class="flex items-center gap-4">
+        <img src="images/logo1.svg" class="h-10 opacity-60 hover:opacity-100 transition">
+        <span class="text-2xl font-bold text-gray-400">Google</span>
+      </div>
+
+      <!-- Company -->
+      <div class="flex items-center gap-4">
+        <img src="images/logo2.svg" class="h-10 opacity-60 hover:opacity-100 transition">
+        <span class="text-2xl font-bold text-gray-400">Reddit</span>
+      </div>
+
+      <!-- Company -->
+      <div class="flex items-center gap-4">
+        <img src="images/logo3.svg" class="h-10 opacity-60 hover:opacity-100 transition">
+        <span class="text-2xl font-bold text-gray-400">Figma</span>
+      </div>
+
+      <!-- Company -->
+      <div class="flex items-center gap-4">
+        <img src="images/logo1.svg" class="h-10 opacity-60 hover:opacity-100 transition">
+        <span class="text-2xl font-bold text-gray-400">Notion</span>
+      </div>
+
+      <!-- Company -->
+      <div class="flex items-center gap-4">
+        <img src="images/logo2.svg" class="h-10 opacity-60 hover:opacity-100 transition">
+        <span class="text-2xl font-bold text-gray-400">Adobe</span>
+      </div>
+
+      <!-- Company -->
+      <div class="flex items-center gap-4">
+        <img src="images/logo3.svg" class="h-10 opacity-60 hover:opacity-100 transition">
+        <span class="text-2xl font-bold text-gray-400">Stripe</span>
+      </div>
+
+       <!-- Company -->
+      <div class="flex items-center gap-4">
+        <img src="images/logo3.svg" class="h-10 opacity-60 hover:opacity-100 transition">
+        <span class="text-2xl font-bold text-gray-400">amazon</span>
+
+         <!-- Company -->
+      <div class="flex items-center gap-4">
+        <img src="images/logo3.svg" class="h-10 opacity-60 hover:opacity-100 transition">
+        <span class="text-2xl font-bold text-gray-400">apple</span>
+      </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- FEATURES -->
+  <section class="py-24">
+
+    <div class="text-center mb-16">
+
+      <p class="uppercase text-sm tracking-[4px] text-gray-500 mb-4">
+        Why Choose Us
+      </p>
+
+      <h2 class="text-4xl lg:text-5xl font-black text-gray-900">
+        Everything you need to create
+        stunning presentations.
+      </h2>
+
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <div class="bg-white rounded-3xl p-8 shadow-lg">
+        <div class="w-14 h-14 rounded-2xl bg-purple-100 flex items-center justify-center text-2xl mb-6">🚀</div>
+        <h3 class="text-2xl font-bold mb-4">Fast Setup</h3>
+        <p class="text-gray-500 leading-7">
+          Launch professional presentations quickly with ready-made layouts.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-3xl p-8 shadow-lg">
+        <div class="w-14 h-14 rounded-2xl bg-purple-100 flex items-center justify-center text-2xl mb-6">🎨</div>
+        <h3 class="text-2xl font-bold mb-4">Modern Design</h3>
+        <p class="text-gray-500 leading-7">
+          Clean typography, beautiful spacing and premium components.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-3xl p-8 shadow-lg">
+        <div class="w-14 h-14 rounded-2xl bg-purple-100 flex items-center justify-center text-2xl mb-6">⚡</div>
+        <h3 class="text-2xl font-bold mb-4">Fully Customizable</h3>
+        <p class="text-gray-500 leading-7">
+          Edit colors, layouts and content to match your brand.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ULTIMATE SLIDES PACK -->
+<section class="py-24">
+
+  <div class="text-center mb-16">
+    <h2 class="text-4xl lg:text-5xl font-black text-gray-900">
+      Ultimate slides pack
+    </h2>
+    <p class="text-gray-500 mt-4">
+      For designers & teams who want speed and quality.
+    </p>
+  </div>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <div class="bg-white rounded-3xl p-8 shadow-lg">
+      <div class="w-12 h-12 bg-gray-100 rounded-2xl mb-6"></div>
+      <h3 class="text-xl font-bold mb-3">Ready-made layouts</h3>
+      <p class="text-gray-500">Use professionally designed slides instantly.</p>
+    </div>
+
+    <div class="bg-white rounded-3xl p-8 shadow-lg">
+      <div class="w-12 h-12 bg-gray-100 rounded-2xl mb-6"></div>
+      <h3 class="text-xl font-bold mb-3">Easy customization</h3>
+      <p class="text-gray-500">Change everything to match your brand.</p>
+    </div>
+
+    <div class="bg-white rounded-3xl p-8 shadow-lg">
+      <div class="w-12 h-12 bg-gray-100 rounded-2xl mb-6"></div>
+      <h3 class="text-xl font-bold mb-3">Export anywhere</h3>
+      <p class="text-gray-500">Works with all major presentation tools.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- EASY TO GET STARTED -->
+<section class="py-24 bg-white">
+
+  <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+    <!-- TEXT -->
+    <div>
+
+      <h2 class="text-4xl font-black text-gray-900 mb-6">
+        Easy to get started
+      </h2>
+
+      <div class="space-y-6">
+
+        <div>
+          <h3 class="font-bold text-xl">01. Choose a template</h3>
+          <p class="text-gray-500 mt-2">Pick from a variety of modern slide designs.</p>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-xl">02. Customize content</h3>
+          <p class="text-gray-500 mt-2">Edit text, colors and layout easily.</p>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-xl">03. Export slides</h3>
+          <p class="text-gray-500 mt-2">Download and present instantly.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- IMAGE -->
+    <div class="relative">
+      <div class="absolute w-72 h-72 bg-purple-200 blur-3xl opacity-40 rounded-full"></div>
+      <img
+        src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop"
+        class="relative rounded-3xl shadow-2xl"
+      />
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SLIDES INSIDE -->
+<section class="py-24">
+
+  <div class="text-center mb-16">
+    <h2 class="text-4xl font-black text-gray-900">Slides inside</h2>
+    <p class="text-gray-500 mt-4">Everything you get in the pack</p>
+  </div>
+
+  <div class="grid md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+    <div class="bg-white p-4 rounded-2xl shadow">
+      <div class="h-40 bg-gray-100 rounded-xl"></div>
+      <p class="mt-3 font-semibold">Cover Slide</p>
+    </div>
+
+    <div class="bg-white p-4 rounded-2xl shadow">
+      <div class="h-40 bg-gray-100 rounded-xl"></div>
+      <p class="mt-3 font-semibold">About Slide</p>
+    </div>
+
+    <div class="bg-white p-4 rounded-2xl shadow">
+      <div class="h-40 bg-gray-100 rounded-xl"></div>
+      <p class="mt-3 font-semibold">Feature Slide</p>
+    </div>
+
+    <div class="bg-white p-4 rounded-2xl shadow">
+      <div class="h-40 bg-gray-100 rounded-xl"></div>
+      <p class="mt-3 font-semibold">Team Slide</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TAILORED SECTION -->
+<section class="py-24 bg-white">
+
+  <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+    <div>
+      <h2 class="text-4xl font-black text-gray-900 mb-6">
+        Tailored for any project
+      </h2>
+
+      <p class="text-gray-500 leading-7">
+        Whether you're pitching, teaching or presenting data,
+        these templates adapt to your needs.
+      </p>
+
+      <ul class="mt-6 space-y-3 text-gray-600">
+        <li>• Startups & business pitches</li>
+        <li>• Education & lectures</li>
+        <li>• Marketing presentations</li>
+      </ul>
+    </div>
+
+    <div>
+      <img
+        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop"
+        class="rounded-3xl shadow-2xl"
+      />
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-24">
+
+  <div class="text-center mb-16">
+
+    <h2 class="text-4xl font-black text-gray-900">
+      Loved by designers & teams
+    </h2>
+
+    <p class="text-gray-500 mt-4">
+      People who use the product every day.
+    </p>
+
+  </div>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <div class="bg-white p-8 rounded-3xl shadow-lg">
+      <p class="text-gray-600 leading-7">
+        “This template pack saved me hours of design work. Everything is clean and modern.”
+      </p>
+      <div class="mt-6 font-bold">Alex Morgan</div>
+      <div class="text-sm text-gray-400">Product Designer</div>
+    </div>
+
+    <div class="bg-white p-8 rounded-3xl shadow-lg">
+      <p class="text-gray-600 leading-7">
+        “Perfect for client presentations. It makes everything look premium instantly.”
+      </p>
+      <div class="mt-6 font-bold">Sarah Lee</div>
+      <div class="text-sm text-gray-400">Marketing Lead</div>
+    </div>
+
+    <div class="bg-white p-8 rounded-3xl shadow-lg">
+      <p class="text-gray-600 leading-7">
+        “Super easy to edit and customize. My team uses it for every pitch.”
+      </p>
+      <div class="mt-6 font-bold">Daniel Kim</div>
+      <div class="text-sm text-gray-400">Startup Founder</div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PRICING -->
+<section class="py-24 bg-white">
+
+  <div class="text-center mb-16">
+
+    <h2 class="text-4xl font-black text-gray-900">
+      Buy once – use forever
+    </h2>
+
+    <p class="text-gray-500 mt-4">
+      Simple pricing, no subscriptions.
+    </p>
+
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-10 max-w-4xl mx-auto">
+
+    <!-- FREE -->
+    <div class="border rounded-3xl p-10">
+
+      <h3 class="text-2xl font-bold mb-4">Free</h3>
+
+      <p class="text-gray-500 mb-6">
+        Basic templates to get started.
+      </p>
+
+      <div class="text-4xl font-black mb-6">$0</div>
+
+      <ul class="text-gray-600 space-y-3 mb-8">
+        <li>• Limited slides</li>
+        <li>• Basic support</li>
+        <li>• Standard quality</li>
+      </ul>
+
+      <button class="w-full bg-gray-100 py-3 rounded-full font-semibold">
+        Get Started
+      </button>
+
+    </div>
+
+    <!-- PRO -->
+    <div class="border-2 border-purple-500 rounded-3xl p-10 shadow-xl">
+
+      <h3 class="text-2xl font-bold mb-4">Pro</h3>
+
+      <p class="text-gray-500 mb-6">
+        Full access to all premium templates.
+      </p>
+
+      <div class="text-4xl font-black mb-6">$49</div>
+
+      <ul class="text-gray-600 space-y-3 mb-8">
+        <li>• All slides included</li>
+        <li>• Lifetime updates</li>
+        <li>• Priority support</li>
+      </ul>
+
+      <button class="w-full bg-purple-600 text-white py-3 rounded-full font-semibold hover:bg-purple-700 transition">
+        Buy Now
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PRE-MADE TEMPLATES -->
+<section class="py-24">
+
+  <div class="text-center mb-16">
+
+    <h2 class="text-4xl font-black text-gray-900">
+      Pre-made templates
+    </h2>
+
+    <p class="text-gray-500 mt-4">
+      Ready-to-use designs for any presentation type.
+    </p>
+
+  </div>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <div class="bg-white rounded-3xl shadow-lg overflow-hidden">
+      <div class="h-48 bg-gray-100"></div>
+      <div class="p-6">
+        <h3 class="font-bold text-xl">Startup Pitch</h3>
+        <p class="text-gray-500 mt-2">Perfect for investors and demos.</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-3xl shadow-lg overflow-hidden">
+      <div class="h-48 bg-gray-100"></div>
+      <div class="p-6">
+        <h3 class="font-bold text-xl">Marketing Deck</h3>
+        <p class="text-gray-500 mt-2">Showcase your brand and strategy.</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-3xl shadow-lg overflow-hidden">
+      <div class="h-48 bg-gray-100"></div>
+      <div class="p-6">
+        <h3 class="font-bold text-xl">Portfolio</h3>
+        <p class="text-gray-500 mt-2">Display your work professionally.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FINAL CALL TO ACTION -->
+<section class="py-24 bg-gradient-to from-purple-600 to-indigo-600 text-white">
+
+  <div class="text-center max-w-2xl mx-auto">
+
+    <h2 class="text-4xl font-black">
+      Start building better presentations today
+    </h2>
+
+    <p class="mt-6 text-white/80">
+      Join thousands of designers and teams already using Gentle Form.
+    </p>
+
+    <button class="mt-10 bg-white text-black px-8 py-4 rounded-full font-bold hover:scale-105 transition">
+      Get Started Now
+    </button>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="py-16 bg-white">
+
+  <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-10">
+
+    <div>
+      <h1 class="font-black text-xl mb-4">Gentle Form</h1>
+      <p class="text-gray-500">
+        Modern presentation templates for creators and teams.
+      </p>
+    </div>
+
+    <div>
+      <h3 class="font-bold mb-4">Product</h3>
+      <ul class="space-y-2 text-gray-500">
+        <li>Templates</li>
+        <li>Pricing</li>
+        <li>Features</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="font-bold mb-4">Company</h3>
+      <ul class="space-y-2 text-gray-500">
+        <li>About</li>
+        <li>Careers</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="font-bold mb-4">Support</h3>
+      <ul class="space-y-2 text-gray-500">
+        <li>Help Center</li>
+        <li>Terms</li>
+        <li>Privacy</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="text-center text-gray-400 mt-12 text-sm">
+    © 2026 Gentle Form. All rights reserved.
+  </div>
+
+</footer>
+
+</body>
+</html>
